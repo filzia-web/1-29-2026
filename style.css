@@ -1,0 +1,42 @@
+/*Selector Tag HTML*/
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color:rgb(0, 0, 0);
+}
+
+h1 {
+    color: rgb(129, 244, 205);
+    font-size: 12px;
+}
+
+p {
+    color: aqua;
+    text-transform: capitalize;
+    border-color: cyan;
+}
+
+/*Class Selector*/
+.red {
+    background-color: red;
+    font-size: 20px;
+}
+
+.huruf-kecil {
+    text-transform: capitalize ;
+    font-size: 25px;
+}
+
+
+
+.pink {
+    font-size: 12px;
+    background-color: darkmagenta;
+}
+
+/*ID Selector*/
+#huruf-besar {
+    text-transform: uppercase;
+    border: 2px solid;
+    color: rgb(51, 51, 225);
+}
+
